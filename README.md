@@ -58,7 +58,7 @@ You can postpone the first permission prompt. Later, right-click the menu bar ca
 
 Once configured, click normally to expand the hidden icons, then click again to collapse them.
 
-The context menu provides range adjustment, hiding all icons to the left, saving and restoring the hidden range, and usage instructions. Click the version number at the bottom to check for updates. **About** opens the product website.
+The context menu provides range adjustment, hiding all icons to the left, saving and restoring the hidden range, and usage instructions. Click the version number at the bottom to check for updates. When an update is available, a green dot appears at the bottom right of the capsule. Select the green version number in the menu to view the update. **About** opens the product website.
 
 ## Notes
 
