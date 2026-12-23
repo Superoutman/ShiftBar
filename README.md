@@ -48,9 +48,12 @@ Download the `.dmg` installer from [Releases](https://github.com/Superoutman/Shi
 
 ## Usage
 
-On first use, allow ShiftBar in **System Settings → Privacy & Security → Accessibility** so it can read menu bar positions and handle range adjustments.
+ShiftBar reads menu bar icon positions to hide and show the icons you choose.
 
-You can postpone the first permission prompt. Later, right-click the menu bar capsule and choose “Open Accessibility Settings…” to continue. ShiftBar detects permission changes automatically without restarting. With no saved position, the capsule starts near the right edge; a one-time guide appears after the first authorization.
+- **macOS 27.3 or later** — Click “Open Permission Settings…” and use + to add ShiftBar in System & App Protection Override, or turn it on if listed. “Choose Apps” does not provide the full menu bar layout. “Override System Protections” allows full control of your Mac. Read [Apple’s explanation](https://support.apple.com/en-us/149699). If you agree, click OK for each of the five items. When all five show Undo, click Allow at the bottom left.
+- **macOS 27.0–27.2** — Follow the prompt to open Privacy & Security → Device Control and Data Access, then turn on ShiftBar.
+
+You can also choose “Later” and right-click the menu bar capsule to open “Open Permission Settings…”. No restart is needed. A one-time guide points to the capsule after you grant access.
 
 1. **Shift-click** the capsule icon to enter range adjustment.
 2. Wait for the adjustment bar to be ready, then hold **Shift** and drag: left increases the hidden range; right decreases it.
